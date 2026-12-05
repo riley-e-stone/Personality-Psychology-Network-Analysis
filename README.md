@@ -8,7 +8,7 @@ This project explores whether network analysis can provide a complementary persp
 
 Using responses to a 50-item personality questionnaire, I constructed a correlation network to investigate how individual items connect and whether groups of closely related items correspond to the five established personality dimensions. I also explored how changing the assumptions used to construct the network affected the resulting patterns.
 
-[View Project Here](PersonalityNetwork.html)
+[View Project Here](PersonalityNetwork.ipynb)
 
 ## Research Question
 
